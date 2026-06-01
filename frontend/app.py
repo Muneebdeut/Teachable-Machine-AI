@@ -21,7 +21,7 @@ API_BASE_URL = os.getenv("API_BASE_URL", "http://127.0.0.1:8000")
 
 st.set_page_config(
     page_title="Teachable Machine AI",
-    page_icon="🧠",
+    page_icon="-",
     layout="wide",
     initial_sidebar_state="collapsed",
 )
@@ -1172,7 +1172,7 @@ def render_topbar() -> None:
     badge_txt = "● Backend Online" if online else "● Backend Offline"
     st.markdown(
         f"<div class='topbar'>"
-        f"<div class='topbar-logo'>🧠 Teachable Machine</div>"
+        f"<div class='topbar-logo'>- Teachable Machine</div>"
         f"<span class='{badge_cls}'>{badge_txt}</span>"
         f"</div>",
         unsafe_allow_html=True,
